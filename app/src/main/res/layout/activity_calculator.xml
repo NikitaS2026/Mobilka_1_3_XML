@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Дисплей -->
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginBottom="20dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:gravity="end|center_vertical"
+        android:padding="15dp"
+        android:text="0"
+        android:textColor="#000000"
+        android:textSize="48sp" />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <!-- операции -->
+        <TableRow android:layout_marginBottom="5dp">
+            <Button android:id="@+id/btnPlus" android:text="+" android:layout_margin="2dp" />
+            <Button android:id="@+id/btnMinus" android:text="-" android:layout_margin="2dp" />
+            <Button android:id="@+id/btnDiv" android:text="/" android:layout_margin="2dp" />
+            <Button android:id="@+id/btnMul" android:text="X" android:layout_margin="2dp" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="5dp">
+            <Button android:id="@+id/btn1" android:text="1" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn2" android:text="2" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn3" android:text="3" android:layout_margin="2dp" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="5dp">
+            <Button android:id="@+id/btn4" android:text="4" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn5" android:text="5" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn6" android:text="6" android:layout_margin="2dp" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="5dp">
+            <Button android:id="@+id/btn7" android:text="7" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn8" android:text="8" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn9" android:text="9" android:layout_margin="2dp" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/btnC" android:text="C" android:layout_margin="2dp" />
+            <Button android:id="@+id/btn0" android:text="0" android:layout_margin="2dp" />
+            <Button android:id="@+id/btnEq" android:text="=" android:layout_margin="2dp" />
+        </TableRow>
+    </TableLayout>
+
+    <!-- Кнопка перехода -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#FFFFFF"
+        android:text="Перейти к переводу"
+        android:textColor="#000000" />
+
+</LinearLayout>

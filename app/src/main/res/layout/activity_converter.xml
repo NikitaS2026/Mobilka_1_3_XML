@@ -1,0 +1,73 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <!--  градусы - радианы -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="градусы" android:gravity="center" android:textColor="#000"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="радианы" android:gravity="center" android:textColor="#000"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+            <EditText android:id="@+id/etGrad" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:inputType="numberDecimal" android:gravity="center" android:layout_margin="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="➔" android:textSize="24sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etRad" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:focusable="false" android:gravity="center" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnCalcGrad" android:layout_width="match_parent" android:layout_height="45dp" android:text="РАССЧИТАТЬ" android:textColor="#FFF" android:background="@drawable/btn_gradient" android:layout_marginBottom="12dp"/>
+
+        <!--  километры - мили -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="километры" android:gravity="center" android:textColor="#000"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="мили" android:gravity="center" android:textColor="#000"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+            <EditText android:id="@+id/etKm" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:inputType="numberDecimal" android:gravity="center" android:layout_margin="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="➔" android:textSize="24sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etMiles" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:focusable="false" android:gravity="center" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnCalcKm" android:layout_width="match_parent" android:layout_height="45dp" android:text="РАССЧИТАТЬ" android:textColor="#FFF" android:background="@drawable/btn_gradient" android:layout_marginBottom="12dp"/>
+
+        <!-- метры - футы -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="метры" android:gravity="center" android:textColor="#000"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="футы" android:gravity="center" android:textColor="#000"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+            <EditText android:id="@+id/etM" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:inputType="numberDecimal" android:gravity="center" android:layout_margin="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="➔" android:textSize="24sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etFeet" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:focusable="false" android:gravity="center" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnCalcM" android:layout_width="match_parent" android:layout_height="45dp" android:text="РАССЧИТАТЬ" android:textColor="#FFF" android:background="@drawable/btn_gradient" android:layout_marginBottom="12dp"/>
+
+        <!--  десят - шестнад -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="десят." android:gravity="center" android:textColor="#000"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="шестнад." android:gravity="center" android:textColor="#000"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+            <EditText android:id="@+id/etDec1" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:inputType="number" android:gravity="center" android:layout_margin="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="➔" android:textSize="24sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etHex" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:focusable="false" android:gravity="center" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnCalcHex" android:layout_width="match_parent" android:layout_height="45dp" android:text="РАССЧИТАТЬ" android:textColor="#FFF" android:background="@drawable/btn_gradient" android:layout_marginBottom="12dp"/>
+
+        <!-- десят - двоич -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="десят." android:gravity="center" android:textColor="#000"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="двоич." android:gravity="center" android:textColor="#000"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+            <EditText android:id="@+id/etDec2" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:inputType="number" android:gravity="center" android:layout_margin="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="➔" android:textSize="24sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/etBin" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="#FFF" android:focusable="false" android:gravity="center" android:layout_margin="4dp"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnCalcBin" android:layout_width="match_parent" android:layout_height="45dp" android:text="РАССЧИТАТЬ" android:textColor="#FFF" android:background="@drawable/btn_gradient" android:layout_marginBottom="16dp"/>
+
+        <!-- кнопка перехода к калькулятору -->
+        <Button android:id="@+id/btnToCalc" android:layout_width="match_parent" android:layout_height="50dp"
+            android:text="КАЛЬКУЛЯТОР" android:backgroundTint="#FFF" android:textColor="#000" />
+
+    </LinearLayout>
+</ScrollView>
